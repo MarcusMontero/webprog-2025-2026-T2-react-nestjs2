@@ -13,11 +13,12 @@ function App() {
   const [content, setContent] = useState('')
   const [author, setAuthor] = useState('')
   const [loading, setLoading] = useState(false)
+  const [error, setError] = useState<string | null>(null)
   const [refresh, setRefresh] = useState(0)
 
   // Use environment variable or default to relative path for production
   // When running locally, if strict CORS, ensure backend allows origin
-  const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000'
+  const API_URL = import.meta.env.VITE_API_URL || '/api'
 
   useEffect(() => {
     fetchPosts()
@@ -25,14 +26,18 @@ function App() {
 
   const fetchPosts = async () => {
     try {
+      setError(null)
       const response = await fetch(`${API_URL}/guestbook`)
       if (response.ok) {
         const data = await response.json()
         setPosts(data)
       } else {
+        const errorText = await response.text()
+        setError(`Failed to fetch posts: ${response.status} ${response.statusText} - ${errorText}`)
         console.error('Failed to fetch posts')
       }
     } catch (error) {
+      setError(`Error fetching posts: ${error instanceof Error ? error.message : String(error)}`)
       console.error('Error fetching posts:', error)
     }
   }
@@ -90,6 +95,7 @@ function App() {
       </div>
 
       <div className="posts-list" style={{ marginTop: '20px' }}>
+        {error && <div style={{ color: 'red', marginBottom: '10px' }}>{error}</div>}
         {posts.map((post) => (
           <div key={post.id} className="card" style={{ marginBottom: '10px', textAlign: 'left', padding: '10px', border: '1px solid #ddd' }}>
             <p><strong>{post.author}</strong> said:</p>
