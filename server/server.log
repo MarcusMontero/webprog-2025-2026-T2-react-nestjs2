@@ -24,3 +24,303 @@ Error: Invalid supabaseUrl: Must be a valid HTTP or HTTPS URL.
     at async Injector.loadInstance (/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/@nestjs/core/injector/injector.js:70:13)
     at async Injector.loadProvider (/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/@nestjs/core/injector/injector.js:98:9)
     at async /workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/@nestjs/core/injector/instance-loader.js:56:13
+[2J[3J[H[[90m6:10:16 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m6:10:17 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +53ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mGuestbookModule dependencies initialized[39m[38;5;3m +32ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +7ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mGuestbookController {/api/guestbook}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/guestbook, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/guestbook, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 28444  - [39m02/16/2026, 6:10:20 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +3ms[39m
+[2J[3J[H[[90m6:10:22 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m6:10:22 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +26ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mGuestbookModule dependencies initialized[39m[38;5;3m +69ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +18ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +9ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mGuestbookController {/api/guestbook}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/guestbook, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/guestbook, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 28559  - [39m02/16/2026, 6:10:23 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+[2J[3J[H[[90m6:14:03 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2688: [0mCannot find type definition file for 'react'.
+  The file is in the program because:
+    Entry point for implicit type library 'react'
+
+[91merror[0m[90m TS2688: [0mCannot find type definition file for 'react-dom'.
+  The file is in the program because:
+    Entry point for implicit type library 'react-dom'
+
+[[90m6:14:04 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:14:06 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2688: [0mCannot find type definition file for 'react'.
+  The file is in the program because:
+    Entry point for implicit type library 'react'
+
+[91merror[0m[90m TS2688: [0mCannot find type definition file for 'react-dom'.
+  The file is in the program because:
+    Entry point for implicit type library 'react-dom'
+
+[[90m6:14:06 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:14:10 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2688: [0mCannot find type definition file for 'react'.
+  The file is in the program because:
+    Entry point for implicit type library 'react'
+
+[91merror[0m[90m TS2688: [0mCannot find type definition file for 'react-dom'.
+  The file is in the program because:
+    Entry point for implicit type library 'react-dom'
+
+[[90m6:14:11 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:14:26 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m6:14:30 PM[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:14:31 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m6:14:32 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +13ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mGuestbookModule dependencies initialized[39m[38;5;3m +25ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +5ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mGuestbookController {/api/guestbook}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/guestbook, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/guestbook, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 30689  - [39m02/16/2026, 6:14:35 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +3ms[39m
+[2J[3J[H[[90m6:18:38 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m6:18:45 PM[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:18:46 PM[0m] File change detected. Starting incremental compilation...
+
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +84ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mGuestbookModule dependencies initialized[39m[38;5;3m +179ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +41ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +12ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mGuestbookController {/api/guestbook}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/guestbook, GET} route[39m[38;5;3m +16ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/guestbook, POST} route[39m[38;5;3m +5ms[39m
+[32m[Nest] 32553  - [39m02/16/2026, 6:18:49 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +27ms[39m
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:18:51 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:18:51 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:18:53 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:25:28 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:25:28 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:25:29 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:25:32 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:25:32 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:25:33 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:25:36 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:25:37 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:25:37 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:25:37 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:25:38 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:25:38 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:26:49 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:26:49 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:26:51 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:26:51 PM[0m] Found 7 errors. Watching for file changes.
+

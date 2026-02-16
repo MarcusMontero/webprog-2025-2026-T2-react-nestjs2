@@ -3,6 +3,6 @@ export declare class GuestbookService {
     private configService;
     private supabase;
     constructor(configService: ConfigService);
-    getPosts(): Promise<any[]>;
-    createPost(content: string, author?: string): Promise<any[]>;
+    getPosts(): unknown;
+    createPost(content: string, author?: string): unknown;
 }

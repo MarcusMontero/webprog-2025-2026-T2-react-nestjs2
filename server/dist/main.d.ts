@@ -1,1 +1,1 @@
-export declare function createApp(): Promise<import("@nestjs/common").INestApplication<any>>;
+export declare function createApp(): unknown;
