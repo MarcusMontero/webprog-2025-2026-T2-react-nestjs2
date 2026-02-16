@@ -324,3 +324,103 @@ Error: Invalid supabaseUrl: Must be a valid HTTP or HTTPS URL.
 
 [[90m6:26:51 PM[0m] Found 7 errors. Watching for file changes.
 
+[2J[3J[H[[90m6:33:47 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:33:48 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:33:51 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:33:56 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:34:00 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:34:03 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:34:03 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:34:04 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:35:03 PM[0m] File change detected. Starting incremental compilation...
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Boolean'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Function'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'IArguments'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Number'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'Object'.
+
+[91merror[0m[90m TS2318: [0mCannot find global type 'RegExp'.
+
+[91merror[0m[90m TS6053: [0mFile '/workspaces/webprog-2025-2026-T2-react-nestjs2/server/node_modules/typescript/lib/lib.es2021.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2021'
+
+[[90m6:35:03 PM[0m] Found 7 errors. Watching for file changes.
+
